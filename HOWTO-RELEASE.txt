@@ -19,7 +19,7 @@ https://pypi.org/project/geographiclib
 
 Version update checks
   CMakeLists.txt version + date
-  package.rst update change log + version in pip install example
+  doc/package.rst update change log + version in pip install example
   remove devel versions from distrib-Python
   make all test lint sanitize doc
   make stage-{doc,dist}
@@ -67,7 +67,7 @@ conda-forge... (copied from geographiclib-cpp-feedstock)
   conda activate build
   conda install -y conda-build conda-verify conda-forge-pinning
 
-  VERSION=2.1
+  VERSION=2.2
   in top level directory...
   conda build recipe --variant-config-file $CONDA_PREFIX/conda_build_config.yaml
   Package in ~/miniconda3/envs/build/conda-bld/noarch/geographiclib-$VERSION-*.conda

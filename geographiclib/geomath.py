@@ -74,7 +74,7 @@ class Math:
   def AngRound(x):
     """Private: Round an angle so that small values underflow to zero."""
 
-    # The makes the smallest gap in x = 1/16 - nextafter(1/16, 0) = 1/2^57
+    # This makes the smallest gap in x = 1/16 - nextafter(1/16, 0) = 1/2^57
     # for reals = 0.7 pm on the earth if x is an angle in degrees.  (This
     # is about 1000 times more resolution than we get with angles around 90
     # degrees.)  We use this to avoid having to deal with near singular

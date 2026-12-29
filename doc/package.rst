@@ -21,7 +21,7 @@ and install it with
 
 .. code-block:: sh
 
-  pip install geographiclib-2.1.tar.gz
+  pip install geographiclib-2.2.tar.gz
 
 It's a good idea to run the unit tests to verify that the installation
 worked OK by running
@@ -46,6 +46,8 @@ Other links
 
 Change log
 ----------
+
+* Version 2.2 (released 2026-12-30)
 
 * Version 2.1 (released 2025-08-21)
 

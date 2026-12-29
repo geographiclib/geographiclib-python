@@ -66,8 +66,8 @@ The routines also calculate several other quantities of interest
   (0,λ\ :sub:`2`), and
   (φ\ :sub:`2`,λ\ :sub:`2`).  It is given in
   meters\ :sup:`2`.
-* *m*\ :sub:`12`, the reduced length of the geodesic is defined such
-  that if the initial azimuth is perturbed by *d*\ α\ :sub:`1`
+* *m*\ :sub:`12` is the reduced length of the geodesic.
+  If the initial azimuth is perturbed by *d*\ α\ :sub:`1`
   (radians) then the second point is displaced by *m*\ :sub:`12`
   *d*\ α\ :sub:`1` in the direction perpendicular to the
   geodesic.  *m*\ :sub:`12` is given in meters.  On a curved surface

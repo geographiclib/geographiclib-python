@@ -211,7 +211,7 @@ class PolygonArea:
       counter-clockwise) traversal counts as a positive area
     :param sign: if true then return a signed result for the area if the
       polygon is traversed in the "wrong" direction instead of returning
-      the area for the rest of the earth
+      the area of the complementary region
     :return: a tuple of number, perimeter (meters), area (meters^2)
 
     Arbitrarily complex polygons are allowed.  In the case of
@@ -256,7 +256,7 @@ class PolygonArea:
       counter-clockwise) traversal counts as a positive area
     :param sign: if true then return a signed result for the area if the
       polygon is traversed in the "wrong" direction instead of returning
-      the area for the rest of the earth
+      the area of the complementary region
     :return: a tuple of number, perimeter (meters), area (meters^2)
 
     """
@@ -297,7 +297,7 @@ class PolygonArea:
       counter-clockwise) traversal counts as a positive area
     :param sign: if true then return a signed result for the area if the
       polygon is traversed in the "wrong" direction instead of returning
-      the area for the rest of the earth
+      the area of the complementary region
     :return: a tuple of number, perimeter (meters), area (meters^2)
 
     """

@@ -566,7 +566,7 @@ class GeodSolveTest(unittest.TestCase):
   def test_GeodSolve96(self):
     """Failure with long doubles found with test case from Nowak + Nowak Da
        Costa (2022).  Problem was using somg12 > 1 as a test that it needed
-       to be set when roundoff could result in somg12 slightly bigger that 1.
+       to be set when roundoff could result in somg12 slightly bigger than 1.
        Found + fixed 2022-03-30."""
     geod = Geodesic(6378137, 1/298.257222101)
     inv = geod.Inverse(0, 0, 60.0832522871723, 89.8492185074635, Geodesic.AREA)
@@ -594,6 +594,15 @@ class GeodSolveTest(unittest.TestCase):
     self.assertAlmostEqual(inv["azi1"],  22.368806, delta = 1.0)
     self.assertAlmostEqual(inv["azi2"], 157.631194, delta = 1.0)
     self.assertAlmostEqual(inv["s12"],   1074081.6, delta = 1e3)
+
+  def test_GeodSolve102(self):
+    """Check failures found on 2026-10-20 by Gregory Constantine in
+       https://github.com/geographiclib/geographiclib/issues/57
+       This includes GeodSolve104"""
+    inv = Geodesic.WGS84.Inverse(0, 0, 1e-17, 179.3964850945431)
+    self.assertAlmostEqual(inv["s12"], 19970325.37082763, delta = 0.5e-8)
+    inv = Geodesic.WGS84.Inverse(0, 0, 1e-17, 179.396486)
+    self.assertAlmostEqual(inv["s12"], 19970325.47162263, delta = 0.5e-8)
 
 class PlanimeterTest(unittest.TestCase):
   """Planimeter tests"""

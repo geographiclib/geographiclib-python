@@ -50,7 +50,7 @@ Computing waypoints
 -------------------
 
 Consider the geodesic between Beijing Airport (40.1N, 116.6E) and San
-Fransisco Airport (37.6N, 122.4W). Compute waypoints and azimuths at
+Francisco Airport (37.6N, 122.4W). Compute waypoints and azimuths at
 intervals of 1000 km using
 :meth:`Geodesic.Line <geographiclib.geodesic.Geodesic.Line>` and
 :meth:`GeodesicLine.Position
