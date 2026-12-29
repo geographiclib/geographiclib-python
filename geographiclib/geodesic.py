@@ -72,7 +72,7 @@ The public attributes for this class are
 #    https://doi.org/10.1007/s00190-012-0578-z
 #    Addenda: https://geographiclib.sourceforge.io/geod-addenda.html
 #
-# Copyright (c) Charles Karney (2011-2022) <karney@alum.mit.edu> and licensed
+# Copyright (c) Charles Karney (2011-2026) <karney@alum.mit.edu> and licensed
 # under the MIT/X11 License.  For more information, see
 # https://geographiclib.sourceforge.io/
 ######################################################################
@@ -99,15 +99,15 @@ class Geodesic:
   nC3x_ = (nC3_ * (nC3_ - 1)) // 2
   nC4_ = GEOGRAPHICLIB_GEODESIC_ORDER
   nC4x_ = (nC4_ * (nC4_ + 1)) // 2
-  maxit1_ = 20
-  maxit2_ = maxit1_ + sys.float_info.mant_dig + 10
+  maxit1_ = 50
+  maxit2_ = maxit1_ + sys.float_info.mant_dig + 15
 
   tiny_ = math.sqrt(sys.float_info.min)
   tol0_ = sys.float_info.epsilon
-  tol1_ = 200 * tol0_
+  tol1_ = 100 * tol0_
   tol2_ = math.sqrt(tol0_)
   tolb_ = tol0_
-  xthresh_ = 1000 * tol2_
+  xthresh_ = 10 * tol0_
 
   CAP_NONE = GeodesicCapability.CAP_NONE
   CAP_C1   = GeodesicCapability.CAP_C1

@@ -17,7 +17,7 @@ endif ()
 set (PROJECT_VERSION_SUFFIX "")
 set (PROJECT_FULLVERSION "${PROJECT_VERSION}${PROJECT_VERSION_SUFFIX}")
 
-set (RELEASE_DATE "2026-12-30")
+set (RELEASE_DATE "2026-12-29")
 
 # Set a default build type for single-configuration cmake generators if
 # no build type is set.

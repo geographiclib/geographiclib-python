@@ -47,7 +47,11 @@ Other links
 Change log
 ----------
 
-* Version 2.2 (released 2026-12-30)
+* Version 2.2 (released 2026-12-29)
+
+  * Fix bug in geodesic inverse calculation with long geodesics which
+    are extremely close to the equator.  The error in the returned
+    distance was about 0.2 mm.
 
 * Version 2.1 (released 2025-08-21)
 

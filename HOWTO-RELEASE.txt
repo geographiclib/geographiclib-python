@@ -23,10 +23,9 @@ Version update checks
   remove devel versions from distrib-Python
   make all test lint sanitize doc
   make stage-{doc,dist}
-  make deploy-{doc,dist}
-  make deploy-package
   update ~/web/geographiclib-web/htdocs/Python/doc link
-  make deplay-doc
+  make deploy-{doc,dist}
+  make deploy-package (do this on petrel -- needs ~/.pypirc)
 
 https://packaging.python.org/en/latest/tutorials/packaging-projects/#uploading-your-project-to-pypi
 

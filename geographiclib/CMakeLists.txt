@@ -15,7 +15,7 @@ if (LINT)
     --max-args=15
     --max-locals=76
     --max-statements=175
-    --max-public-methods=34
+    --max-public-methods=35
     --min-public-methods=0
     --min-similarity-lines=9
     --max-nested-blocks=10
