@@ -106,7 +106,7 @@ class Geodesic:
   tol0_ = sys.float_info.epsilon
   tol1_ = 100 * tol0_
   tol2_ = math.sqrt(tol0_)
-  tolb_ = tol0_
+  tolb_ = tol0_/32768
   xthresh_ = 10 * tol0_
 
   CAP_NONE = GeodesicCapability.CAP_NONE

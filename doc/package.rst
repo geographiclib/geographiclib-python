@@ -47,6 +47,10 @@ Other links
 Change log
 ----------
 
+* Version 2.2.1 (released 2026-12-30)
+
+  * Fix missed variable update in previous version.
+
 * Version 2.2 (released 2026-12-29)
 
   * Fix bug in geodesic inverse calculation with long geodesics which

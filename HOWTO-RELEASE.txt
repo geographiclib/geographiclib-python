@@ -59,16 +59,16 @@ conda-forge... (copied from geographiclib-cpp-feedstock)
 
   geographiclib-feedstock
   git pull
-  edit README.md recipe/meta.yaml
-  reset build number in meta.yaml to 0
+  edit README.md recipe/recipe.yaml
+  reset build number in recipe.yaml to 0
   conda remove -y -n build --all
   conda create -y -n build
   conda activate build
   conda install -y conda-build conda-verify conda-forge-pinning
 
-  VERSION=2.2
+  VERSION=2.2.1
   in top level directory...
-  conda build recipe --variant-config-file $CONDA_PREFIX/conda_build_config.yaml
+  conda build recipe --variant-config-file $CONDA_PREFIX/conda-forge.yml
   Package in ~/miniconda3/envs/build/conda-bld/noarch/geographiclib-$VERSION-*.conda
 
   conda deactivate
